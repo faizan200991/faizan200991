@@ -1,3 +1,4 @@
+
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=faizan200991.faizan200991" alt="Visitor badge" />
 
 <h1 align="left">
@@ -9,29 +10,30 @@
 <br/>
 
 <div align="left">
- 
- I’m currently working on <b>Web Development & ERP projects</b><br><br>
- 
- I’m currently learning <b>AI & Cloud (AWS/Azure)</b><br><br>
 
- Ask me about <b>Python, JavaScript, PHP,</b> — or open an issue <a href="https://github.com/faizan200991/faizan200991/issues">here</a><br><br>
+I'm currently working on <b>Web Development & ERP projects</b><br><br>
 
- I’m always open to collaborating on exciting projects<br><br>
+I'm currently learning <b>AI & Cloud (AWS/Azure)</b><br><br>
 
- Passionate about building impactful tech solutions for education, sustainability, and real-world problems
+Ask me about <b>Python, JavaScript, PHP</b> — or open an issue <a href="https://github.com/faizan200991/faizan200991/issues">here</a><br><br>
+
+I'm always open to collaborating on exciting projects<br><br>
+
+Passionate about building impactful tech solutions for education, sustainability, and real-world problems
+
 </div>
- 
+
 <br/>
 
-<div align="left"> 
+<div align="left">
   <a href="mailto:zikrullahk96@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
+    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
   </a>
   <a href="https://www.linkedin.com/in/zikrullah-faizan-a52757299" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/faizan200991" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </div>
 
@@ -54,6 +56,11 @@
 <h2 align="left">Certifications & Achievements</h2>
 
 <div align="left">
+
+<a href="https://www.credly.com/earner/earned/badge/4ed898a4-717a-4bbe-ab6d-8224d1c551a5" target="_blank">
+  <img src="https://images.credly.com/size/680x680/images/7f02e32a-a1d9-4948-8be5-d05902fbdb3b/blob" height="60" alt="New Credly Certification Badge" />
+</a>
+&nbsp;
 
 <a href="https://learn.microsoft.com/api/achievements/share/en-us/ZikrullahFaizan-1518/HAX75NW8?sharingId=A37627BA3F52AF67">
   <img src="https://learn.microsoft.com/en-us/training/achievements/get-started-ai-fundamentals.svg" height="60" />
@@ -112,15 +119,12 @@
 </div>
 
 <hr/>
+
 <h2 align="left">GitHub Stats</h2>
 
 <div align="left">
   <img width="390" src="https://streak-stats.demolab.com?user=faizan200991&theme=react&border_radius=10" />
-
-  
   <br/>
-
-  
 </div>
 
 <br/><br/>
