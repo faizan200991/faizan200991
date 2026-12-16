@@ -64,8 +64,6 @@ Open to research collaborations, internships and innovative technology projects.
 <tr>
 <td width="25%" align="center">
 <h3>IntelliPalm</h3>
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts" width="95" />
-<br/><br/>
 AI-powered CPO quality early-warning system.
 <br/><br/>
 <sub>JPG Hackathon Champion</sub>
@@ -73,8 +71,6 @@ AI-powered CPO quality early-warning system.
 
 <td width="25%" align="center">
 <h3>SIGAP</h3>
-<img src="https://skillicons.dev/icons?i=python,sklearn" width="65" />
-<br/><br/>
 AI flood early-warning and community resilience concept.
 <br/><br/>
 <sub>International Business Plan Winner</sub>
@@ -82,8 +78,6 @@ AI flood early-warning and community resilience concept.
 
 <td width="25%" align="center">
 <h3>LEVELUP</h3>
-<img src="https://skillicons.dev/icons?i=react,ts,supabase" width="95" />
-<br/><br/>
 Real-time AI-guided coding classroom.
 <br/><br/>
 <a href="https://github.com/faizan200991/levelup">Code</a> ·
@@ -92,8 +86,6 @@ Real-time AI-guided coding classroom.
 
 <td width="25%" align="center">
 <h3>Defect Detective</h3>
-<img src="https://skillicons.dev/icons?i=nextjs,firebase,vercel" width="95" />
-<br/><br/>
 AI-assisted manufacturing troubleshooting.
 <br/><br/>
 <sub>AI Horizon Finalist</sub>
@@ -103,29 +95,21 @@ AI-assisted manufacturing troubleshooting.
 <tr>
 <td align="center">
 <h3>FreightIQ</h3>
-<img src="https://img.shields.io/badge/Document_AI-0077B5?style=flat-square" />
-<br/><br/>
 Intelligent shipping document verification dashboard.
 </td>
 
 <td align="center">
 <h3>SmartChat AI</h3>
-<img src="https://img.shields.io/badge/Generative_AI-0077B5?style=flat-square" />
-<br/><br/>
 Conversational AI with saved history and voice replies.
 </td>
 
 <td align="center">
 <h3>SmartShop</h3>
-<img src="https://skillicons.dev/icons?i=react,ts,nodejs" width="95" />
-<br/><br/>
 Modern multilingual e-commerce marketplace.
 </td>
 
 <td align="center">
 <h3>MaSAA</h3>
-<img src="https://img.shields.io/badge/Full_Stack-0077B5?style=flat-square" />
-<br/><br/>
 Website and membership management system.
 </td>
 </tr>
@@ -133,29 +117,21 @@ Website and membership management system.
 <tr>
 <td align="center">
 <h3>SustainHer</h3>
-<img src="https://skillicons.dev/icons?i=html,css,js" width="95" />
-<br/><br/>
 Women's empowerment and leadership platform.
 </td>
 
 <td align="center">
 <h3>AIU Quran Portal</h3>
-<img src="https://skillicons.dev/icons?i=html,css,js" width="95" />
-<br/><br/>
 National Quran Competition 2026 portal.
 </td>
 
 <td align="center">
 <h3>Nangrahar Library</h3>
-<img src="https://img.shields.io/badge/Web_Development-0077B5?style=flat-square" />
-<br/><br/>
 Digital library and resource management system.
 </td>
 
 <td align="center">
 <h3>SkyCast</h3>
-<img src="https://skillicons.dev/icons?i=react,js,css" width="95" />
-<br/><br/>
 Live weather forecasts and interactive maps.
 </td>
 </tr>
@@ -163,29 +139,21 @@ Live weather forecasts and interactive maps.
 <tr>
 <td align="center">
 <h3>EduCareer Connect</h3>
-<img src="https://skillicons.dev/icons?i=html,css,js" width="95" />
-<br/><br/>
 International education consultancy platform.
 </td>
 
 <td align="center">
 <h3>AIU Orators</h3>
-<img src="https://skillicons.dev/icons?i=html,css,js" width="95" />
-<br/><br/>
 Public speaking and student engagement website.
 </td>
 
 <td align="center">
 <h3>E-ProTech</h3>
-<img src="https://skillicons.dev/icons?i=html,css,js" width="95" />
-<br/><br/>
 Sustainable technology and e-waste awareness.
 </td>
 
 <td align="center">
 <h3>More Projects</h3>
-<img src="https://skillicons.dev/icons?i=github,vercel" width="65" />
-<br/><br/>
 Explore my complete development portfolio.
 <br/><br/>
 <a href="https://portfolio-five-drab-39.vercel.app/">Portfolio</a> ·
@@ -308,7 +276,7 @@ Explore my complete development portfolio.
 <a href="https://www.credly.com/badges/a2ede403-f7a3-42a6-b01a-0e9ef8366868/public_url">
 <img src="https://images.credly.com/images/f70980b1-9016-4301-9636-dd74c183ac92/blob" height="55" alt="Certification Badge" />
 </a>
-<a href="https://www.credly.com/badges/6ac775ed-7d91-4ccf-96b2-b75ada2e6440">
+<a href="https://www.credly.com/badges/6ac775ed-7d91-4ccf-96b2-b75ada2e6440/public_url">
 <img src="https://images.credly.com/images/5c9ac371-96a8-46a8-a48f-aaa4230cd360/blob" height="55" alt="Certification Badge" />
 </a>
 <a href="https://coursera.org/share/210026a9cb621c11f03dd62cd5476b15">
